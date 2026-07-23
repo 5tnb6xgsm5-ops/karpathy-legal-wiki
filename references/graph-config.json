@@ -1,0 +1,47 @@
+{
+  "collapse-filter": false,
+  "search": "-path:Raw原始材料 -path:System系统",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:一审",
+      "color": { "a": 1, "rgb": 16733525 }
+    },
+    {
+      "query": "path:二审",
+      "color": { "a": 1, "rgb": 6144436 }
+    },
+    {
+      "query": "path:Issue争点",
+      "color": { "a": 1, "rgb": 4360189 }
+    },
+    {
+      "query": "path:Regulation法规",
+      "color": { "a": 1, "rgb": 16766720 }
+    },
+    {
+      "query": "tag:对比分析",
+      "color": { "a": 1, "rgb": 10357825 }
+    },
+    {
+      "query": "path:索引地图",
+      "color": { "a": 1, "rgb": 9934743 }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": -1,
+  "nodeSizeMultiplier": 1.5,
+  "lineSizeMultiplier": 1.2,
+  "collapse-forces": false,
+  "centerStrength": 0.55,
+  "repelStrength": 8,
+  "linkStrength": 0.8,
+  "linkDistance": 200,
+  "scale": 1,
+  "close": true
+}
